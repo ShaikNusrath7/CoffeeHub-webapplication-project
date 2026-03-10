@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoffeeHub PROJECT1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='coffee.css') }}">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='logo.jpg') }}" alt="coffeeHub Logo">
+        
+            </div>
+            <ul class ="navlink">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu" >Menu</a></li>
+                <li><a href="#about" >About</a></li>
+                <li><a href="#offers" class=>Offer</a></li>
+                <li><a href="#testimonials" >Testimonials</a></li>
+                <li><a href="#contact" >Contact</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-text">
+                <h1>Freshly Brewed Coffee, Just for you</h1>
+                <p>Experience the perfect cup every time at
+                 <span>CoffeeHub</span></p>
+                <a href="#menu"class="btn">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!--menu section -->
+<section id="menu" class="menu container">
+    <h2 class="section-title">Our Menu</h2>
+     <div class="menu-grid">
+        <div class="menu-item">
+            <img src="{{ url_for('static', filename='coffee1.jpeg') }}" alt="Espresso">
+           <h3>Espresso</h3>
+           <p>Strong and bold coffee shot</p>
+           <span>$3.00</span>
+        </div> 
+    <div class="menu-item">
+        <img src="{{ url_for('static', filename='coffee2.jpg') }}" alt="Latte">
+           <h3>Latte</h3>
+           <p>Smooth espresso with steamed milk </p>
+           <span>$4.50</span>
+        </div>
+        
+    <div class="menu-item">
+        <img src="{{ url_for('static', filename='coffee3.jpg') }}" alt="Cappuccino">
+           <h3>Cappucino</h3>
+           <p>Perfect blend of espressp, milk & foam </p>
+           <span>$4.00</span>
+        </div> 
+    </div>
+</section>
+
+<!--about section-->
+<section id="about" class ="about container
+">
+    <div class="about-text">
+        <h2 class="section-title">About Us</h2>
+        <p>At CoffeHub, we believe in serving coffee that's brewed to prefection using the finest beans from around the world.
+            cozy cafe offers a warm ,inviting atmosphere where you can relax ,work,
+            or meet freinds while enjoying your favorite cup.
+        </p>
+        <a href="#contact" class ="btn secondary-btn">Visit Us</a>
+    </div>
+    <div class="about.img">
+         <img src="{{ url_for('static', filename='about.jpg') }}" alt="About CoffeeHub">
+        
+    </div>
+</section>
+
+<!--sepical offers section-->
+<section id="offers" class="offers">
+    <div class="container">
+        <h2 class="section-title">Special Offers</h2>
+        <div class ="offers-grid">
+            <div class="offer-card">
+                <h3>Buy 1 Get 1 Free</h3>
+                <p>Every Monday, enjoy a free cofee on us with your first purchase.</p>
+            </div>
+            <div class="offer-card">
+                <h3>Happy Hour</h3>
+                <p>From 4 pm to 6pm daily - 25% off all drinks.</p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!--Testimonials Section-->
+<section id="testimonials" class="testimonials">
+    <div class="container">
+        <h2 class="section-title">What Our Customer Say</h2>
+        <div class="testimonial-grid"> 
+            <div class="testimonial"> 
+                <p>"Best coffee in town! The aroma and taste are simply unbeatable."</p>
+                <span>- Sarah J.</span>
+            </div>
+
+        <div class="testimonial"> 
+                <p>"A cozy place with freindly staff and great service every time."</p>
+                <span>- Michael B.</span>
+            </div>  
+        <div class="testimonial"> 
+                <p>"Their cappuccino is my all-time favorite.
+                    Highly recommend!"</p>
+                <span>- Emma L.</span>
+            </div>     
+        </div>
+    </div>
+</section>
+ <!--Contact Section-->
+ <section id="contact" class="contact container">
+    <h2 class="section-title">Contact Us</h2>
+
+    <form action="/contact" method="POST">
+        <input type="text" name="name" placeholder="Your Name" id="naam" >
+          <input type="email"  name="email"    placeholder="Your Email" id="mail" >
+          <textarea name="message" placeholder="Your Message..." id="msg" ></textarea>
+            <button type="Submit" class="btn" >Send Message</button> 
+    </form>
+ </section>
+  
+ <footer>
+    <div class="footer-container container">
+        <p> &copy; 2025 CoffeeHub. All rights reserved By Hayati </p>
+        <div class="social-links">
+            <a href="#">
+                <img src="{{ url_for('static', filename='Facebook_logo.jpg') }}">
+
+            </a>
+            <a href="#">
+                <img src="{{ url_for('static', filename='Instagram_logo.jpg') }}">
+            </a>
+            <a href="#">
+                <img src="{{ url_for('static', filename='twitter_logo.jpg') }}">
+            </a>
+        </div>
+    </div>
+ </footer>
+ <script  src="{{ url_for('static', filename='coffee.js') }}"></script>
+ 
+</head>
+</body>
+</html>
